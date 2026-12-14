@@ -1,0 +1,134 @@
+
+/* Base styles */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fafafa;
+    color: #222;
+    font-family: "Georgia", Georgia, serif;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Main layout */
+
+.container {
+    width: 75%;
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 24px;
+}
+
+/* Header */
+
+header {
+    margin-bottom: 55px;
+}
+
+h1 {
+    font-size: 25px;
+    font-weight: normal;
+    margin: 0;
+    letter-spacing: -1px;
+}
+
+/* Social links */
+
+.social-links {
+    display: flex;
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.social-links a {
+    color: #555;
+    font-size: 19px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.social-links a:hover {
+    color: #000;
+}
+
+.subtitle {
+    color: #888;
+    margin-top: 8px;
+}
+
+/* Sections */
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+section p {
+    margin: 0;
+}
+
+/* Links */
+
+a {
+    color: #222;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+a:hover {
+    color: #888;
+}
+
+/* Resume */
+
+.resume-link {
+    margin-bottom: 20px;
+}
+
+.resume-preview-link {
+    display: block;
+    width: 100%;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.resume-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+    transition: opacity 0.2s ease;
+}
+
+.resume-preview-link:hover .resume-image {
+    opacity: 0.85;
+}
+
+/* Footer */
+
+footer {
+    border-top: 1px solid #ddd;
+    margin-top: 70px;
+    padding-top: 15px;
+    color: #999;
+    font-size: 12px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .container {
+        width: 92%;
+        margin-top: 50px;
+        padding: 0 12px;
+    }
+}
